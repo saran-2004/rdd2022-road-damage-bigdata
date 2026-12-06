@@ -1,0 +1,32 @@
+# Spark / Hive local metastore (machine-specific, regenerated automatically)
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Raw dataset (download from the official RDD2022 source instead)
+RDD2022_India/
+data/raw/
+*.zip
+*.tar.gz
+
+# Large/regenerable Spark outputs
+*.parquet/
+*.crc
+_SUCCESS
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/
+
+# Local copy of the dataset
+data/
